@@ -1,12 +1,17 @@
 {
-  "last_checked": "December 12, 2026 (00:28 EST)",
-  "has_alert": false,
-  "alerts": [],
-  "seen_keys": [
+  "last_checked": "December 15, 2026 (04:45 EST)",
+  "has_alert": true,
+  "alerts": [
     {
-      "k": "major 401k provider faces multiday outage how to protect your retirement savings from cyber threa",
-      "ts": "2026-12-08T01:35:00.471834+00:00"
-    },
+      "headline": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "source": "CNBC",
+      "grade": "GOV",
+      "direction": "bullish",
+      "timestamp": "2026-12-15T04:45:46.619597-05:00",
+      "pub_time": "2026-12-15T03:33:48-05:00"
+    }
+  ],
+  "seen_keys": [
     {
       "k": "chinese ceo charged with conspiracy to divert nvidia tech to china",
       "ts": "2026-12-08T23:18:08.708940+00:00"
@@ -30,6 +35,22 @@
     {
       "k": "us house advances resolution to halt iran war as government shutdown looms",
       "ts": "2026-12-11T05:32:23.598756+00:00"
+    },
+    {
+      "k": "nvidia shares erase all gains since jensen huang returned as ceo",
+      "ts": "2026-12-15T09:45:46.975368+00:00"
+    },
+    {
+      "k": "western leaders confront putin over ukraine war at trump’s g20 summit",
+      "ts": "2026-12-15T09:45:46.975368+00:00"
+    },
+    {
+      "k": "trump touts 500 billion india trade deal as one of the biggest ever here are 3 big takeaways",
+      "ts": "2026-12-15T09:45:46.975368+00:00"
+    },
+    {
+      "k": "g20 meeting tests a uschina relationship that looks likely to deteriorate further",
+      "ts": "2026-12-15T09:45:46.975368+00:00"
     }
   ]
 }
