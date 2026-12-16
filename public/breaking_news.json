@@ -1,33 +1,8 @@
 {
-  "last_checked": "December 15, 2026 (04:45 EST)",
-  "has_alert": true,
-  "alerts": [
-    {
-      "headline": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-      "source": "CNBC",
-      "grade": "GOV",
-      "direction": "bullish",
-      "timestamp": "2026-12-15T04:45:46.619597-05:00",
-      "pub_time": "2026-12-15T03:33:48-05:00"
-    }
-  ],
+  "last_checked": "December 16, 2026 (00:42 EST)",
+  "has_alert": false,
+  "alerts": [],
   "seen_keys": [
-    {
-      "k": "chinese ceo charged with conspiracy to divert nvidia tech to china",
-      "ts": "2026-12-08T23:18:08.708940+00:00"
-    },
-    {
-      "k": "lululemon says it will exit footwear category reports declining sales",
-      "ts": "2026-12-08T23:18:08.708940+00:00"
-    },
-    {
-      "k": "stocks are in a rocky patch as 2026 winds down revamp your bond holdings to boost returns",
-      "ts": "2026-12-08T23:18:08.708940+00:00"
-    },
-    {
-      "k": "nvidias credit rating could be next casualty of jensen huang scandal",
-      "ts": "2026-12-08T23:18:08.708940+00:00"
-    },
     {
       "k": "oil prices slide as political shifts in the us and israel raise hopes of iran war deescalation",
       "ts": "2026-12-11T05:32:23.598756+00:00"
@@ -51,6 +26,14 @@
     {
       "k": "g20 meeting tests a uschina relationship that looks likely to deteriorate further",
       "ts": "2026-12-15T09:45:46.975368+00:00"
+    },
+    {
+      "k": "nvidia’s huang admitted to affairs with more foreign nationals sources say",
+      "ts": "2026-12-16T05:42:57.174855+00:00"
+    },
+    {
+      "k": "trump says putin wants to make a deal but zelenskyy likely does not as eu urges moscow to end wa",
+      "ts": "2026-12-16T05:42:57.174855+00:00"
     }
   ]
 }
