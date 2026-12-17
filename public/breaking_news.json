@@ -1,7 +1,16 @@
 {
-  "last_checked": "December 16, 2026 (15:53 EST)",
-  "has_alert": false,
-  "alerts": [],
+  "last_checked": "December 16, 2026 (20:43 EST)",
+  "has_alert": true,
+  "alerts": [
+    {
+      "headline": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "source": "CNBC",
+      "grade": "GOV",
+      "direction": "bullish",
+      "timestamp": "2026-12-16T20:43:48.193341-05:00",
+      "pub_time": "2026-12-16T19:52:38-05:00"
+    }
+  ],
   "seen_keys": [
     {
       "k": "oil prices slide as political shifts in the us and israel raise hopes of iran war deescalation",
@@ -70,6 +79,30 @@
     {
       "k": "jeffries releases ai bill of rights laying out democrats plan to regulate the technology",
       "ts": "2026-12-16T20:53:41.854817+00:00"
+    },
+    {
+      "k": "senate passes bill banning chinese automakers in us through at least 2042",
+      "ts": "2026-12-17T01:43:48.408450+00:00"
+    },
+    {
+      "k": "microsoft and amazon join trumps voluntary ai safety pact",
+      "ts": "2026-12-17T01:43:48.408450+00:00"
+    },
+    {
+      "k": "us and south korean officials reject claims washington wanted a piece of samsung",
+      "ts": "2026-12-17T01:43:48.408450+00:00"
+    },
+    {
+      "k": "dr oz missed ethics deadline sold hospital bonds on day of federal funding announcement",
+      "ts": "2026-12-17T01:43:48.408450+00:00"
+    },
+    {
+      "k": "inside india newsletter trump wants a boeing boom in india its airlines may not be ready",
+      "ts": "2026-12-17T01:43:48.408450+00:00"
+    },
+    {
+      "k": "kalshi traders give nearly 50 odds that bitcoin hits 25000 before 100000",
+      "ts": "2026-12-17T01:43:48.408450+00:00"
     }
   ]
 }
