@@ -1,7 +1,16 @@
 {
-  "last_checked": "December 30, 2026 (19:55 EST)",
-  "has_alert": false,
-  "alerts": [],
+  "last_checked": "December 31, 2026 (14:39 EST)",
+  "has_alert": true,
+  "alerts": [
+    {
+      "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "source": "CNBC",
+      "grade": "GOV",
+      "direction": "bullish",
+      "timestamp": "2026-12-31T14:39:20.731465-05:00",
+      "pub_time": "2026-12-31T14:21:31-05:00"
+    }
+  ],
   "seen_keys": [
     {
       "k": "uae ‘spy sheikh’ gives up 49 stake in trump family’s proposed crypto bank source says",
@@ -50,6 +59,14 @@
     {
       "k": "inside india newsletter gold’s worst drop since 2013 puts india’s booming loan industry at risk",
       "ts": "2026-12-31T00:55:41.392020+00:00"
+    },
+    {
+      "k": "copper prices jump the most since july 2025 after trump’s 15 tariff",
+      "ts": "2026-12-31T19:39:21.168820+00:00"
+    },
+    {
+      "k": "our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "ts": "2026-12-31T19:39:21.168820+00:00"
     }
   ]
 }
